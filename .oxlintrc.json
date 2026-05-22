@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "import", "oxc"],
+  "env": {
+    "node": true,
+    "builtin": true
+  },
+  "rules": {
+    "no-console": "off",
+    "typescript/no-unused-vars": "error",
+    "import/no-cycle": "error",
+    "typescript/no-explicit-any": "warn",
+    "eqeqeq": "error",
+    "no-throw-literal": "error",
+    "prefer-const": "error"
+  },
+  "ignorePatterns": ["node_modules", "dist", "bun.lock"]
+}
